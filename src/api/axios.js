@@ -11,7 +11,7 @@ import axios from "axios";
 // ─────────────────────────────────────────────────────────────────────────
 //http://localhost:5000/api
 //https://kalash.app/api
-const BASE_URL ="https://catalogueserver-wqvl.onrender.com/api";
+const BASE_URL ="https://employee.pothysswarnamahalapp.com/api";
 
 const api = axios.create({
   baseURL: BASE_URL,
